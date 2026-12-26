@@ -5,7 +5,7 @@ category: working_papers
 permalink: /publication/agentcy
 excerpt: "In a survey of 1,500 full-time senior managers, just over half report that their organization has at least one AI agent built into its work processes, yet fewer than half of those managers are aware of a formal policy governing agents — and the correlation between integrating and governing agents is positive but small."
 date: 2025-01-06
-venue: 
+venue:  'Revise and Resubmit at Research Policy'
 paperurl: 'https://emmawiles.github.io/storage/agentcy.pdf'
 coauthors: '<a href="https://www.innessa.net/">Innessa Colaiacovo</a>'
 so_what: "AI agents are diffusing broadly — just over half of senior managers report at least one built into their organization's work processes — but fewer than half of those managers know of any policy governing agent use, suggesting firms are integrating agents faster than they are governing them."
